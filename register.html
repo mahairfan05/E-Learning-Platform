@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>register</title>
+    <link rel="stylesheet" href="styleR.css">
+</head>
+
+
+<body>
+    <img src="header.png">
+    <section id="register">
+        <div class="register">
+            <form id="registerForm">
+                <div class="register1">
+
+                    <h1> Create your account </h1>
+                </div>
+                <div class="register1">
+                    <h3>
+                        Email
+                    </h3>
+
+                    <input type="email" id="email" name="email" required>
+
+                </div>
+
+                <div class="register1">
+                    <h3>
+                        Password
+                    </h3>
+
+                    <input type="password" id="password" name="password" required>
+
+                </div>
+
+
+                <div class="register1">
+                    <h3>
+                        Confirm Password
+                    </h3>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required>
+                </div>
+
+                <div class="register1">
+                    <button class="show" type="button">Show Password</button>
+                </div>
+
+
+                <div class="register1">
+                    <button class="sub" type="submit">
+                        submit
+                    </button>
+                    <p id="message"></p>
+                </div>
+            </form>
+        </div>
+        <div class="register1">
+            <p>
+                &copy; The Skillster. All Rights Reserved
+            </p>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="register.js"></script>
+
+</body>
+
+</html>

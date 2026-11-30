@@ -1,0 +1,90 @@
+body {
+    background-color: rgb(100, 100, 154);
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.head img {
+    text-align: right;
+    margin-left: 2px;
+}
+
+.head button {
+    margin-bottom: 20px;
+    color: white;
+    background-color: salmon;
+    border-right: 1px solid black;
+}
+
+.line {
+    height: 60px;
+    width: 1px;
+    background-color: black;
+}
+
+.questions h1 {
+    font-size: 30px;
+    /* margin-left: 0px; */
+    text-decoration: underline;
+    font-weight: bold;
+    text-align: center;
+    letter-spacing: 3px;
+}
+
+.questions {
+    width: 70%;
+    margin: 40px auto;
+}
+
+.questions .r {
+    width: 100%;
+    padding: 20px 25px;
+    margin: 10px 0;
+
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-r span {
+    font-size: 28px;
+}
+
+.footer button {
+    background-color: salmon;
+    color: white;
+    text-align: center;
+    margin-left: 1100px;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 35px;
+    width: 120px;
+    border-radius: 15px;
+    text-decoration: underline;
+}

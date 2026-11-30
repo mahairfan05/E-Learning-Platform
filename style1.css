@@ -1,0 +1,175 @@
+#login {
+    background-image: url();
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.logo {
+    height: 100px;
+    width: 100px;
+    object-fit: contain;
+}
+
+
+.login {
+    display: flex;
+    align-items: left;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.login1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.login1 h1 {
+    font-size: 20px;
+    width: 600px;
+    height: 10px;
+    margin-top: 5px;
+    margin-left: 30px;
+    text-align: center;
+    font-family: "Playfair Display", serif;
+
+}
+
+.login1 p {
+    font-size: 30px;
+    width: 600px;
+    height: 10px;
+    margin-top: 10px;
+    margin-left: 2px;
+    text-align: center;
+    letter-spacing: 2px;
+    font-family: "Playfair Display", serif;
+}
+
+.login1 h2 {
+    font-size: 25px;
+    width: 200px;
+    height: 10px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    margin-right: 200px;
+    text-align: left;
+    text-decoration: underline;
+    font-family: "Playfair Display", serif;
+
+}
+
+.login1 h2 {
+    text-align: left;
+}
+
+.login1 input {
+    font-size: 20px;
+    width: 400px;
+    height: 20px;
+    margin-top: 5px;
+    margin-left: 200px;
+    margin-bottom: 10px;
+    margin-right: 200px;
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+}
+
+
+.login1 .forgot {
+    margin-top: 10px;
+    height: 40px;
+    width: 160px;
+    border: none;
+    font-weight: bold;
+    margin-bottom: 2px;
+    margin-left: 300px;
+    text-decoration: underline;
+    color: blue;
+    background-color: white;
+    font-family: "Playfair Display", serif;
+
+}
+
+.loginow:hover {
+    transform: scale(1.10);
+}
+
+.forgot:hover {
+    transform: scale(1.10);
+}
+
+.register:hover {
+    transform: scale(1.05);
+}
+
+
+
+.login1 .loginow {
+    background-color: salmon;
+    height: 40px;
+    width: 420px;
+    border-radius: 22px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    margin-left: 20px;
+    font-family: "Playfair Display", serif;
+}
+
+
+
+.final .register {
+    color: black;
+    font-weight: bold;
+    background-color: white;
+    border: none;
+    font-size: 25px;
+    font-family: "Playfair Display", serif;
+
+}
+
+.final .dont {
+    color: #555;
+    border: none;
+    font-size: 20px;
+    margin-left: 10px;
+    margin-right: 0px;
+    font-family: "Playfair Display", serif;
+
+}
+
+.final .register {
+    color: black;
+    font-weight: bold;
+    background-color: white;
+    border: none;
+    font-size: 20px;
+    margin-left: 2px;
+    font-family: "Playfair Display", serif;
+
+}
+
+.final {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+}
+
+.body {
+    height: auto;
+}
+
+
+.footer {
+    display: flex;
+    align-items: right;
+    justify-content: right;
+    gap: 20px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
